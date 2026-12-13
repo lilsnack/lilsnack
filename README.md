@@ -11,15 +11,6 @@ By day I'm an IT student; by night I make music.
 - **Bitwarden clients** — bug reports and fixes upstream.
 - **Reverse engineering** — Ghidra decompiles of kernels and bootloaders, documented as I go.
 
-## music
-
-I also make music, under a name I keep separate from here.
-
 ## elsewhere
 
 - Site: [lilsnack.github.io](https://lilsnack.github.io)
-
-## stats
-
-![lilsnack's GitHub stats](https://github-readme-stats.vercel.app/api?username=lilsnack&show_icons=true&theme=transparent)
-![top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lilsnack&layout=compact&theme=transparent)
