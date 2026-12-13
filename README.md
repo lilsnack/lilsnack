@@ -1,23 +1,20 @@
-# hey, i'm lilsnack
+# lilsnack
 
-Open-source tinkerer, Android recovery wrangler, musician, and IT student. I take cheap, forgotten hardware and teach it new tricks — custom recoveries, mainline Linux ports, and the firmware archaeology that gets you there.
+IT student focused on low-level Linux, firmware reverse engineering, and bringing discontinued consumer hardware up to mainline. Outside of systems work, I make music.
 
-## what i'm working on
+## Focus
 
-- **Recovery matrix** — forgotten hardware, one ladder: back it up, get in, modern kernel, upstream. Every device climbs the same five milestones (M0–M4); status per device below.
-- **Reverse engineering** — Ghidra decompiles of kernels and bootloaders, documented as I go.
-- **Private tooling** — in the middle of a major refactor before I publish it.
-- **Rust rewrites** — porting my tooling to Rust, one project at a time, as each one comes up for changes.
+- **Hardware bring-up** — Taking abandoned devices from stock firmware through custom recovery, mainline Linux, and upstreamable drivers.
+- **Reverse engineering** — Ghidra analysis of proprietary bootloaders, stock kernels, and undocumented vendor protocols.
+- **Systems tooling** — Refactoring internal utilities and incrementally porting components to Rust ahead of public release.
 
-## recovery matrix — device status
+## Hardware Bring-Up
 
-| device | progress | milestones | where it stands |
-| --- | --- | --- | --- |
-| Alcatel Joy Tab 2 | `██████░░░░` 60% | M0 ✅ · M1 ✅ · M2 🚧 · M3 🚧 · M4 ⬜ | TWRP 14.1 and OrangeFox final, full no-bugs pass done. Mainline kernel next; the PowerVR GPU is the hard part. |
-| TCL Pop 7 | `███░░░░░░░` 30% | M0 🚧 · M1 🚧 · M2 ⬜ · M3 🚧 · M4 ⬜ | TWRP in place, parked in recovery; backup/restore tests and the OrangeFox pass still to go. Stock kernel fully decompiled. |
-| Samsung Galaxy Light | `███░░░░░░░` 30% | M0 ✅ · M1 🚧 · M2 ⬜ · M3 ⬜ · M4 ⬜ | Fingerprinted (Exynos, Download mode). Odin decompile in progress; stock backup next, then TWRP. |
-| Steam Link | `██░░░░░░░░` 15% | 1j1 🚧 · 1j6 🚧 · the rest ⬜ | Nine steps (1j1–1j9) instead of five: no Android here, the goal is our own kernel replacing Valve's. NAND image started; on-box work waits on an Ethernet cable. |
+`Backup` → `Recovery` → `Mainline Kernel` → `Driver RE` → `Upstream`
 
-## elsewhere
-
-- Site: [lilsnack.github.io](https://lilsnack.github.io)
+| Device | Stage | Status |
+| --- | --- | --- |
+| **Alcatel Joy Tab 2** | Mainline & GPU RE | TWRP 14.1 and OrangeFox complete; stock 4.9 verified and mainline MT6761 booted (read-only). Reverse-engineering PowerVR (`rgx`) for upstream work. |
+| **TCL Pop 7** | Recovery & GPU RE | TWRP in place; backup/restore validation and OrangeFox pass remaining. Stock 3.10 kernel decompiled; mapping Adreno 304. |
+| **Samsung Galaxy Light** | Firmware extraction | Exynos fingerprinted via Download mode. Reverse-engineering the Odin protocol (Heimdall path); stock backup and TWRP next. |
+| **Valve Steam Link** | NAND & bootloader RE | Custom mainline Linux / postmarketOS port replacing Valve's 3.8 kernel (non-Android). NAND dump started; bootloader and Valve runtime decompiles in progress. |
